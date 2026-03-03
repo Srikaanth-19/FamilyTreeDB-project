@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Family Tree System</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Family Tree Management</h1>
+
+<div class="form-container">
+    <h3>Add Member</h3>
+    <input type="text" id="name" placeholder="Name">
+    <select id="gender">
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+    </select>
+    <input type="number" id="fatherId" placeholder="Father ID">
+    <input type="number" id="motherId" placeholder="Mother ID">
+    <button onclick="addMember()">Add Member</button>
+</div>
+
+<h3>Link Spouse</h3>
+
+<select id="member1"></select>
+<select id="member2"></select>
+
+<button onclick="linkSpouse()">Marry</button>
+
+<h3>Members</h3>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Gender</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody id="memberTable"></tbody>
+</table>
+<br/>
+<input type="text" id="searchBox" placeholder="Search name">
+<button onclick="searchPerson()">Search</button>
+<br/>
+<button onclick="exportPNG()">Export PNG</button>
+
+<h3>Family Tree</h3>
+<div id="treeContainer"></div>
+
+
+
+
+
+<script src="script.js"></script>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+
+</body>
+</html>
